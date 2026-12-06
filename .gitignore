@@ -1,0 +1,5 @@
+# Generated build artifacts and temporary files
+/search_results.txt
+diagnostic
+*.o
+build/
